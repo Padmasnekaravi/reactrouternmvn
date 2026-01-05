@@ -36,3 +36,18 @@
     transform: rotate(360deg);
   }
 }
+#n1
+{
+text-decoration: none;
+margin-right: 15px;
+border-radius: 5px;
+}
+nav
+{
+  background-color: aqua;
+}
+#n1:hover
+{
+  background-color: lightseagreens;
+  color: antiquewhite;
+}
