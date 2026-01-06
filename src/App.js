@@ -7,7 +7,7 @@ import DataInsert from './components/DataInsert'
 import Help from './components/Help'
 import Navbar from './components/Navbar'
 const App = () => {
-  return (
+return (
     <>
     <Navbar></Navbar>
     <Routes>
